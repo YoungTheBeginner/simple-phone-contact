@@ -1,6 +1,12 @@
 # Contact Form (Java GUI)
 
-Simple Swing application with a form to input **Name**, **Email**, and **Phone**, then display entries in a table.
+Simple Swing application with a form to input **Name**, **Email**, and **Phone**, then display, edit, and delete entries in a table.
+
+Features:
+
+- Add contacts to the list
+- Edit the selected contact
+- Delete the selected contact
 
 ## Run
 
